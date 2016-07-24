@@ -1,6 +1,3 @@
-### fpc-crosswin - Crosscompiler-framework for Windows ###
-[Take a look here](http://fpc-crosswin.googlecode.com)
-
 ### TfrxVisualComponent ###
 This is a control and Delphi-Extension helping you to design Report-Components for [FastReport](http://www.fast-report.com) inside your Delphi.
 For a quick overview, take a look at this [video](http://vimeo.com/27714031).
